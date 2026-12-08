@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Li Xiaodi's Personal Homepage"
 title_separator          : "-"
 name                     : &name "Li Xiaodi"
-description              : &description "Li Xiaodi's homepage — Researcher at iFLYTEK Research, specializing in quantum computation, quantum information theory, and quantum AI."
+description              : &description "Li Xiaodi's homepage — Researcher at Intelligent Quantum Inception, working on quantum computing, quantum information theory, and AI for Science."
 url                      : https://xiao-dili.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Xiao-diLi/Xiao-diLi.github.io"
@@ -26,12 +26,13 @@ author:
   name             : "Li Xiaodi（李逍迪）"
   name_zh          : "李逍迪（Li Xiaodi）"
   pronouns         : # example: "she/her"  
-  bio              : "Researcher at iFLYTEK Research. Quantum computation, quantum information, and quantum AI."
-  bio_zh           : "科大讯飞研究院研究员，主要从事量子计算、量子信息理论与量子 AI 研究。"
-  location         : "Hefei, China"
-  location_zh      : "中国合肥"
-  employer         : "iFLYTEK Research"
-  employer_zh      : "科大讯飞研究院"
+  bio              : "Researcher at Intelligent Quantum Inception. Quantum computing, quantum information theory, and AI for Science."
+  bio_zh           : "量智开物研究员，主要从事量子计算、量子信息理论与 AI for Science 研究。"
+  location         : # City intentionally omitted
+  location_zh      : # City intentionally omitted
+  employer         : "Intelligent Quantum Inception"
+  employer_zh      : "量智开物"
+  employer_url     : "https://www.iqitek.com/"
   uri              : https://xiao-dili.github.io # URL
   email            : # "我名字拼音atfudan.edu.cn" 
 
@@ -142,7 +143,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Social media default site image
-og_description           : "Li Xiaodi is a researcher at iFLYTEK Research specializing in quantum computation, quantum information theory, quantum AI, and neutral-atom quantum computing."
+og_description           : "Li Xiaodi is a researcher at Intelligent Quantum Inception working on quantum computing theory, quantum information theory, neutral-atom quantum computing, and AI for Science."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

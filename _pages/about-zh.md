@@ -2,7 +2,7 @@
 permalink: /zh/
 title: "李逍迪"
 seo_title: "李逍迪 | 量子计算与量子信息研究"
-description: "李逍迪现任科大讯飞研究院研究员，主要从事量子计算、量子信息理论、量子 AI 与中性原子阵列量子计算研究。"
+description: "李逍迪现任量智开物，主要从事量子计算理论、量子信息理论、中性原子量子计算和AI for Science研究。"
 lang: zh-CN
 og_locale: zh_CN
 alternate_og_locale: en_US
@@ -23,42 +23,44 @@ has_cover: true
   <figcaption class="home-hero__credit">摄影 · 李逍迪</figcaption>
 </figure>
 
-我目前就职于**科大讯飞研究院（iFLYTEK Research）**，从事**量子计算**、**量子信息理论**与**量子 AI** 的研究工作。
+我目前就职于**量智开物**，从事**量子计算**、**量子信息理论**与**AI for Science** 的研究工作。
 {: .home-lead}
 
-2016–2021 年，在浙江大学读博期间，我的研究方向为高能物理形式理论，主要聚焦于**散射振幅**和 **Feynman 积分约化**，研究了 Einstein-Yang-Mills 振幅的展开问题，并发展了基于微分算子和代数方法的单圈积分计算新方法。毕业后，我在中国科学技术大学从事博士后研究，继续开展散射振幅方面的工作。
+2016–2021 年，在浙江大学读博期间，我的研究方向为高能物理形式理论，主要聚焦于**量子场论**和**散射振幅**。
 
-2022 年，我加入上海图灵量子担任量子算法工程师。2023 至 2025 年，我在复旦大学从事博士后研究，研究方向转向**量子信息理论**，包括基于经典影子（classical shadow）的量子态验证、纠缠维度认证以及量子信息掩蔽。目前，我就职于**科大讯飞研究院（iFLYTEK Research）**，探索量子计算与人工智能的交叉领域，主要关注**基于中性原子阵列的量子计算**。
+2023–2025 年，我在复旦大学从事博士后研究，研究方向转向**量子信息理论**。
+
+目前，我就职于**量智开物**，主要关注**中性原子量子计算**，探索量子计算与人工智能的交叉领域。
 
 ## 研究兴趣
 
 <div class="research-grid">
   <div class="research-card">
-  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></div>
+  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-braille"></i></div>
   <div class="research-card__body">
-  <h3>量子态验证</h3>
-  <p>基于经典影子框架的高效通用量子态验证与测量复杂度优化。</p>
-  </div>
-  </div>
-  <div class="research-card">
-  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-diagram-project"></i></div>
-  <div class="research-card__body">
-  <h3>量子纠缠</h3>
-  <p>基于约化矩的纠缠维度认证方法以及随机近似量子信息掩蔽。</p>
+  <h3>中性原子量子计算</h3>
+  <p>大规模无缺陷中性原子阵列快速组装算法与硬件感知控制。</p>
   </div>
   </div>
   <div class="research-card">
   <div class="research-card__icon" aria-hidden="true"><i class="fas fa-cubes"></i></div>
   <div class="research-card__body">
   <h3>量子纠错</h3>
-  <p>容错量子计算架构与面向实用硬件的量子算法设计。</p>
+  <p>容错量子计算架构、纠错码设计与面向实用硬件的量子算法。</p>
   </div>
   </div>
   <div class="research-card">
-  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-braille"></i></div>
+  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-diagram-project"></i></div>
   <div class="research-card__body">
-  <h3>中性原子量子计算</h3>
-  <p>大规模无缺陷中性原子阵列快速组装算法与量子 AI 交叉研究。</p>
+  <h3>量子编译</h3>
+  <p>基于大模型与验证器引导强化学习的量子线路优化与可验证编译。</p>
+  </div>
+  </div>
+  <div class="research-card">
+  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-atom"></i></div>
+  <div class="research-card__body">
+  <h3>AI for Science</h3>
+  <p>探索人工智能与量子物理、理论物理及前沿科学计算的深度交叉。</p>
   </div>
   </div>
 </div>
@@ -85,19 +87,6 @@ has_cover: true
   <a class="home-text-link" href="{{ base_path }}/zh/cv/"><i class="fas fa-file-lines" aria-hidden="true"></i> 个人简历</a>
   <a class="home-text-link" href="https://scholar.google.com/citations?user=h80jD5gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
 </div>
-
-## 教育经历
-
-<ul class="education-list">
-  <li>
-  <div class="education-list__degree"><strong>物理学博士</strong><span class="education-list__inst">浙江大学物理系</span></div>
-  <span class="education-list__period">2016 – 2021</span>
-  </li>
-  <li>
-  <div class="education-list__degree"><strong>物理学学士</strong><span class="education-list__inst">山东大学物理学院</span></div>
-  <span class="education-list__period">2012 – 2016</span>
-  </li>
-</ul>
 
 ## 联系方式
 

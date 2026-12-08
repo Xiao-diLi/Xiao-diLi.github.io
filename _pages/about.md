@@ -2,7 +2,7 @@
 permalink: /
 title: "Li Xiaodi (李逍迪)"
 seo_title: "Li Xiaodi (李逍迪) | Quantum Computing Researcher"
-description: "Li Xiaodi is a researcher at iFLYTEK Research working on quantum computation, quantum information theory, quantum AI, and neutral-atom quantum computing."
+description: "Li Xiaodi is a researcher at Intelligent Quantum Inception, working on quantum computing theory, quantum information theory, neutral-atom quantum computing, and AI for Science."
 lang: en
 og_locale: en_US
 alternate_og_locale: zh_CN
@@ -26,42 +26,44 @@ redirect_from:
   <figcaption class="home-hero__credit">Photo · Li Xiaodi</figcaption>
 </figure>
 
-I am a researcher at **iFLYTEK Research**, working on **quantum computation**, **quantum information theory**, and **quantum AI**.
+I am currently at **Intelligent Quantum Inception**, working on **quantum computing**, **quantum information theory**, and **AI for Science**.
 {: .home-lead}
 
-During my Ph.D. at Zhejiang University (2016–2021), I focused on theoretical high-energy physics, particularly on **scattering amplitudes** and **Feynman integral reduction**, developing new algebraic and differential-operator methods for computing one-loop integrals and expanding Einstein-Yang-Mills amplitudes. After graduating, I continued this line of research as a postdoctoral fellow at the University of Science and Technology of China (USTC).
+During my Ph.D. at Zhejiang University (2016–2021), I worked in theoretical high-energy physics, focusing on **quantum field theory** and **scattering amplitudes**.
 
-In 2022, I joined Turing Quantum (Shanghai) as a quantum algorithm engineer, where I gained hands-on experience bridging quantum theory with practical algorithm development. From 2023 to 2025, I was a postdoctoral researcher at Fudan University, where my work shifted toward **quantum information theory** — including quantum state verification via classical shadows, entanglement certification, and quantum information masking. I am now at **iFLYTEK Research**, exploring the intersection of quantum computing and artificial intelligence, and **neutral-atom array quantum computing**.
+During my postdoctoral research at Fudan University (2023–2025), my focus shifted toward **quantum information theory**.
+
+I am now at **Intelligent Quantum Inception**, focusing on **neutral-atom quantum computing** and exploring the intersection of quantum computing and artificial intelligence.
 
 ## Research Interests
 
 <div class="research-grid">
   <div class="research-card">
-  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></div>
+  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-braille"></i></div>
   <div class="research-card__body">
-  <h3>Quantum State Verification</h3>
-  <p>Classical shadow protocols and sample-efficient verification of quantum states.</p>
-  </div>
-  </div>
-  <div class="research-card">
-  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-diagram-project"></i></div>
-  <div class="research-card__body">
-  <h3>Quantum Entanglement</h3>
-  <p>Entanglement dimensionality certification via moments and quantum information masking.</p>
+  <h3>Neutral-Atom Quantum Computing</h3>
+  <p>Fast assembly of large-scale defect-free atom arrays and hardware-aware control.</p>
   </div>
   </div>
   <div class="research-card">
   <div class="research-card__icon" aria-hidden="true"><i class="fas fa-cubes"></i></div>
   <div class="research-card__body">
   <h3>Quantum Error Correction</h3>
-  <p>Fault-tolerant quantum architectures and noise-resilient quantum algorithms.</p>
+  <p>Fault-tolerant quantum architectures, error-correcting codes, and hardware-efficient algorithms.</p>
   </div>
   </div>
   <div class="research-card">
-  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-braille"></i></div>
+  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-diagram-project"></i></div>
   <div class="research-card__body">
-  <h3>Neutral-Atom Quantum Computing</h3>
-  <p>Fast assembly of large-scale defect-free atom arrays and quantum AI methods.</p>
+  <h3>Quantum Compilation</h3>
+  <p>Verifiable quantum compilation and circuit optimization via LLMs and verifier-guided RL.</p>
+  </div>
+  </div>
+  <div class="research-card">
+  <div class="research-card__icon" aria-hidden="true"><i class="fas fa-atom"></i></div>
+  <div class="research-card__body">
+  <h3>AI for Science</h3>
+  <p>Exploring the intersection of artificial intelligence with quantum physics and scientific computing.</p>
   </div>
   </div>
 </div>
@@ -88,19 +90,6 @@ In 2022, I joined Turing Quantum (Shanghai) as a quantum algorithm engineer, whe
   <a class="home-text-link" href="{{ base_path }}/cv/"><i class="fas fa-file-lines" aria-hidden="true"></i> Curriculum Vitae</a>
   <a class="home-text-link" href="https://scholar.google.com/citations?user=h80jD5gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
 </div>
-
-## Education
-
-<ul class="education-list">
-  <li>
-  <div class="education-list__degree"><strong>Ph.D. in Physics</strong><span class="education-list__inst">Department of Physics, Zhejiang University</span></div>
-  <span class="education-list__period">2016 – 2021</span>
-  </li>
-  <li>
-  <div class="education-list__degree"><strong>B.S. in Physics</strong><span class="education-list__inst">School of Physics, Shandong University</span></div>
-  <span class="education-list__period">2012 – 2016</span>
-  </li>
-</ul>
 
 ## Contact
 

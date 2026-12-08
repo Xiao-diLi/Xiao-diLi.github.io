@@ -565,6 +565,18 @@ html[data-theme="dark"] .theme-svg--sun {
       font-size: 0.9em;
       flex-shrink: 0;
     }
+
+    a {
+      color: var(--text-body);
+      text-decoration: none;
+      border-bottom: 1px solid var(--card-border-strong);
+      transition: color 0.18s ease, border-color 0.18s ease;
+
+      &:hover {
+        color: var(--primary-color);
+        border-bottom-color: var(--primary-color);
+      }
+    }
   }
 }
 
@@ -651,6 +663,10 @@ html[data-theme="dark"] .theme-svg--sun {
     color: var(--primary-color);
     text-decoration: none;
     transition: color 0.2s ease, border-color 0.2s ease;
+
+    strong {
+      color: inherit;
+    }
 
     &:hover {
       color: var(--primary-hover);
@@ -1671,7 +1687,7 @@ html[data-theme="dark"] .theme-svg--sun {
 .footer-shell {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   flex-wrap: wrap;
   gap: 12px 24px;
 }

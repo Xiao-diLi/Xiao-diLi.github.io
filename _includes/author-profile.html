@@ -41,7 +41,7 @@
     {% if author_employer or author_location %}
       <ul class="author__meta-list">
         {% if author_employer %}
-          <li><i class="fas fa-fw fa-building-columns" aria-hidden="true"></i><span>{{ author_employer }}</span></li>
+          <li><i class="fas fa-fw fa-building-columns" aria-hidden="true"></i>{% if author.employer_url %}<a href="{{ author.employer_url }}" target="_blank" rel="noopener noreferrer">{{ author_employer }}</a>{% else %}<span>{{ author_employer }}</span>{% endif %}</li>
         {% endif %}
         {% if author_location %}
           <li><i class="fas fa-fw fa-location-dot" aria-hidden="true"></i><span>{{ author_location }}</span></li>
